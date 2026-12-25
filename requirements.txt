@@ -1,0 +1,13 @@
+torch
+transformers
+librosa
+soundfile
+numpy
+pandas
+scipy
+matplotlib
+Pillow
+tqdm
+psutil
+gradio
+jiwer
